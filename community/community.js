@@ -119,7 +119,7 @@ function row(p) {
   const meta = el('span', 'cm-meta'); meta.append(...byline(p));
   top.append(tagChip(p.tag), meta);
   const nums = el('span', 'cm-nums');
-  nums.append(el('span', null, `♥ ${p.ups}`), el('span', null, t('cmCommentsN', { n: p.replies })));
+  nums.append(el('span', null, `♥ ${p.ups}`), el('span', null, (LANG === 'en' && p.replies === 1 ? '1 comment' : t('cmCommentsN', { n: p.replies }))));
   nums.setAttribute('aria-label', t('cmNumsAria', { u: p.ups, n: p.replies }));
   a.append(top, el('strong', 'cm-card-title', p.title), el('span', 'cm-card-lead', p.lead.replace(/\s+/g, ' ')), nums);
   li.append(a);
