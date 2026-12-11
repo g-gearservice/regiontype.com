@@ -564,7 +564,7 @@ body:is(.signing,.setting,.paging) #courseBtns .course-map text{opacity:0}
   padding:5px 8px 6px; border-radius:12px;
   font-size:24px; font-weight:700; cursor:pointer; white-space:nowrap;
 }
-.region-opt span{text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.region-opt span{text-align:right;min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.15}
 /* 원형 체크. .toggle 과 같은 결이되 라디오라 화살표 이동은 네이티브가 맡는다 */
 .region-opt input{
   appearance:none; -webkit-appearance:none; margin:0; flex:0 0 auto; order:1; cursor:pointer;
