@@ -604,6 +604,7 @@ body:is(.signing,.setting,.paging) #courseBtns .course-map text{opacity:0}
 }
 .stat.time.warn b{color:var(--accent-text)}
 .stat span{color:var(--ink-soft)}
+.unit{margin-left:.25em}
 .combo{color:var(--accent-text);font-weight:800;font-size:24px;min-width:80px}
 
 .stage{flex:1;position:relative;display:flex;justify-content:center;min-height:0}
